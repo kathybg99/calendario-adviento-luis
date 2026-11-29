@@ -1,0 +1,9 @@
+CALENDARIO DE ADVIENTO PARA LUIS
+
+Este paquete contiene index.html, una página autónoma (no necesita imágenes ni librerías externas).
+
+Para probarla: abre index.html en un navegador. Activa “Modo de prueba” para habilitar los 24 días.
+
+Para publicarla con GitHub Pages: crea un repositorio, sube index.html a la raíz, abre Settings > Pages, elige Deploy from a branch, selecciona main y /(root), y guarda. GitHub generará el enlace público del sitio.
+
+WhatsApp: el botón abre WhatsApp; por seguridad y por las limitaciones de los enlaces web, Luis deberá seleccionar el chat de Katherine y tocar el icono de videollamada. La página no puede iniciar una llamada por sí sola.
